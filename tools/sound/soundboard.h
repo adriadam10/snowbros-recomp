@@ -5,6 +5,7 @@
 
 #include "board.h"
 #include "make.h"
+#include "ym3812.h"
 
 #include <array>
 #include <vector>
@@ -13,7 +14,7 @@ namespace snowbros::sound {
 
 constexpr unsigned kRate = 3000000 / 72;
 
-class Soundboard : public arcade::sound::Board {
+class Soundboard : public arcade::sound::Board<arcade::sound::Ym3812> {
 public:
     explicit Soundboard(std::vector<uint8_t> program) : Board(2), m_program(std::move(program)) { m_cpu.Reset(); }
 
