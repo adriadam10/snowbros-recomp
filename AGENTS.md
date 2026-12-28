@@ -35,5 +35,5 @@ A static recompilation of *Snow Bros.* (Arcade) to a native program. What is in 
 ## Conventions
 
 - Everything in English: code, comments, docs, commits (Conventional Commits) and pull requests.
-- Every script starts with what it does, why and how to run it. A new tool gets its row in [arcade/README.md](arcade/README.md) or [tools/README.md](tools/README.md).
+- Every script starts with what it does, why and how to run it. A new tool gets its row in the README of its folder in [arcade/](arcade/README.md) or in [tools/README.md](tools/README.md).
 - Fix a feature that causes a bug where it breaks; do not switch it off.

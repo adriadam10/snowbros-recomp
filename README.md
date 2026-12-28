@@ -65,7 +65,7 @@ $ build/snowbros-recomp --data data
 
 | Folder | What is in it |
 |---|---|
-| [runtime/](runtime/) | What replaces the board: its memory and controls, its picture, who sounds, and the program's own words and settings |
+| [runtime/](runtime/) | What replaces the board: its picture, who sounds, its controls and its words |
 | [arcade/](arcade/) | What any arcade game on a 68000 needs: the translator, the program, the set-up and the tests |
 | [tools/](tools/) | What is this game's in the set-up: its chips, its drawing orders, its sound board |
 | [tests/](tests/) | The same for the tests |
