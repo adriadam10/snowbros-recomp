@@ -1,0 +1,23 @@
+{
+  "name": "Snow Bros. Recompiled",
+  "author": "adriadam10",
+  "repo": "https://github.com/adriadam10/snowbros-recomp",
+  "origin": "arcade",
+  "game": "Snow Brothers",
+  "igdb_id": "4399",
+  "game_year": "1990",
+  "version": "0.1.0",
+  "assets": { "linux": "snowbros-recomp-*-linux-x86_64.AppImage", "win": "snowbros-recomp-*-windows-x86_64.zip" },
+  "blurb": "The arcade game, native on Windows and Linux: its own drawing and sound, and no emulated chips.",
+  "description": "Snow Bros. - Nick & Tom (arcade, set 1) as a native program for Windows and Linux, for one or two players. The game's 68000 code is translated to C++ ahead of time and compiled for your CPU. Its drawing is done natively, and its music and effects are made into audio files when it is set up: no interpreter, no JIT and no emulated chips while you play.\n\nThe set-up builds the game on your PC from your own copy. Nothing of the game is in the download, and it connects to nothing on the internet but its own updates.",
+  "needs": "Windows 10 (1809) or 11, or Linux from 2022 or newer; your own snowbros.zip (set 1)",
+  "credits": "The translator comes from tmcleroy/cps2recomp (GPL-3.0). The sounds are made with ymfm by Aaron Giles (BSD-3-Clause).",
+  "features": ["Controller", "Keyboard"],
+  "rl_ach": "no",
+  "ai": "yes",
+  "ai_uses": ["code", "text"],
+  "ai_note": "Claude helped write the program, the tools and the docs",
+  "links": [],
+  "icon": "icon.png",
+  "pictures": { "shots": [] }
+}

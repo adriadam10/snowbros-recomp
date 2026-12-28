@@ -1,0 +1,376 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Snow Bros. Recompiled",
+  "repo": "adriadam10/snowbros-recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your copy of Snow Bros. (snowbros.zip)",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "zip"
+          ]
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "AppRun",
+      "snowbros-recomp.exe"
+    ],
+    "args": [
+      "--data",
+      "{data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "AppRun",
+      "snowbros-recomp.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}",
+      "--data",
+      "{data}"
+    ],
+    "label": "Build the game from your copy",
+    "done": [
+      "{data}/ready",
+      "{data}/game/snowbros.zip"
+    ],
+    "keeps_copy": true
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{data}/user/settings.ini"
+        }
+      ]
+    }
+  ],
+  "saves": [
+    "{data}/user"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/game"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "mods": [
+      {
+        "path": "{data}/mods"
+      }
+    ]
+  },
+  "settings": [
+    {
+      "id": "language",
+      "label": "Language",
+      "choices": [
+        {
+          "label": "System's",
+          "set": {
+            "language": ""
+          }
+        },
+        {
+          "label": "English",
+          "set": {
+            "language": "en"
+          }
+        },
+        {
+          "label": "Español",
+          "set": {
+            "language": "es"
+          }
+        },
+        {
+          "label": "Français",
+          "set": {
+            "language": "fr"
+          }
+        },
+        {
+          "label": "Deutsch",
+          "set": {
+            "language": "de"
+          }
+        },
+        {
+          "label": "Italiano",
+          "set": {
+            "language": "it"
+          }
+        }
+      ],
+      "defaults": {
+        "language": ""
+      }
+    },
+    {
+      "id": "fullscreen",
+      "label": "Full screen",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "fullscreen": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "fullscreen": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "fullscreen": "0"
+      }
+    },
+    {
+      "id": "smooth",
+      "label": "Smooth picture",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "smooth": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "smooth": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "smooth": "0"
+      }
+    },
+    {
+      "id": "scan_lines",
+      "label": "Lines of a tube",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "scan_lines": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "scan_lines": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "scan_lines": "0"
+      }
+    },
+    {
+      "id": "keep_records",
+      "label": "Keep the records",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "keep_records": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "keep_records": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "keep_records": "1"
+      }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "slider": {
+        "key": "volume",
+        "min": 0,
+        "max": 100,
+        "step": 10
+      },
+      "defaults": {
+        "volume": "100"
+      }
+    },
+    {
+      "id": "lives",
+      "label": "Lives",
+      "choices": [
+        {
+          "label": "1",
+          "set": {
+            "lives": "2000"
+          }
+        },
+        {
+          "label": "2",
+          "set": {
+            "lives": "0000"
+          }
+        },
+        {
+          "label": "3",
+          "set": {
+            "lives": "3000"
+          }
+        },
+        {
+          "label": "4",
+          "set": {
+            "lives": "1000"
+          }
+        }
+      ],
+      "defaults": {
+        "lives": "3000"
+      }
+    },
+    {
+      "id": "difficulty",
+      "label": "Difficulty",
+      "choices": [
+        {
+          "label": "Easy",
+          "set": {
+            "difficulty": "0200"
+          }
+        },
+        {
+          "label": "Normal",
+          "set": {
+            "difficulty": "0300"
+          }
+        },
+        {
+          "label": "Hard",
+          "set": {
+            "difficulty": "0100"
+          }
+        },
+        {
+          "label": "Hardest",
+          "set": {
+            "difficulty": "0000"
+          }
+        }
+      ],
+      "defaults": {
+        "difficulty": "0300"
+      }
+    },
+    {
+      "id": "bonus_life",
+      "label": "Extra life",
+      "choices": [
+        {
+          "label": "100,000",
+          "set": {
+            "bonus_life": "0C00"
+          }
+        },
+        {
+          "label": "200,000",
+          "set": {
+            "bonus_life": "0800"
+          }
+        },
+        {
+          "label": "100,000 and every 200,000",
+          "set": {
+            "bonus_life": "0400"
+          }
+        },
+        {
+          "label": "Never",
+          "set": {
+            "bonus_life": "0000"
+          }
+        }
+      ],
+      "defaults": {
+        "bonus_life": "0C00"
+      }
+    },
+    {
+      "id": "continue",
+      "label": "Continues",
+      "choices": [
+        {
+          "label": "On",
+          "set": {
+            "continue": "8000"
+          }
+        },
+        {
+          "label": "Off",
+          "set": {
+            "continue": "0000"
+          }
+        }
+      ],
+      "defaults": {
+        "continue": "8000"
+      }
+    },
+    {
+      "id": "demo_sounds",
+      "label": "Sound in the demo",
+      "choices": [
+        {
+          "label": "On",
+          "set": {
+            "demo_sounds": "0008"
+          }
+        },
+        {
+          "label": "Off",
+          "set": {
+            "demo_sounds": "0000"
+          }
+        }
+      ],
+      "defaults": {
+        "demo_sounds": "0008"
+      }
+    }
+  ],
+  "system": {
+    "windows": {
+      "version": "10.0.17763"
+    },
+    "linux": {
+      "glibc": "2.35"
+    },
+    "minimum": {
+      "os": "Windows 10 (version 1809) or 11, 64-bit, or 64-bit Linux from 2022 or newer",
+      "storage": "1 GB"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "about": "What the tests in arcade/ have to know of this game's board",
+  "rom": "0x40000",
+  "ram": ["0x100000", "0x104000"],
+  "program": "extracted/program.bin",
+  "listing": "extracted/list.txt",
+  "unicorn_is_wrong": {},
+  "live": ["build/live", "extracted"],
+  "live_times": ["build/live-times", "extracted"],
+  "look": {"floor, from 0": "0x101572", "enemies left": "0x101574", "boss's energy (FFFF, beaten)": "0x1018CA", "the other boss's": "0x10190A"},
+  "mame": {
+    "set": "snowbros",
+    "width": 256,
+    "height": 224,
+    "clock": 8000000,
+    "cycles_a_picture": 139130.4348,
+    "coin_late": 0,
+    "buttons": {
+      "up": "P1 Up", "down": "P1 Down", "left": "P1 Left", "right": "P1 Right", "shoot": "P1 Button 1", "jump": "P1 Button 2",
+      "third": "P1 Button 3", "up2": "P2 Up", "down2": "P2 Down", "left2": "P2 Left", "right2": "P2 Right", "shoot2": "P2 Button 1",
+      "jump2": "P2 Button 2", "start": "1 Player Start", "start2": "2 Players Start", "coin": "Coin 1"
+    }
+  }
+}

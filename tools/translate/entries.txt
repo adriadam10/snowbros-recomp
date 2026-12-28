@@ -1,0 +1,25 @@
+# Where the program is entered and no fixed jump says it, in hex.
+# The three interrupts of a picture: at line 32, 128 and 240
+C0
+120
+184
+# What each of them comes back to is written by the program that waits (100000): after its `andi #n,sr`, and at it again if the
+# interrupt was not the one it waited for
+3C2
+43E
+466
+50A
+526
+542
+5F8
+614
+630
+# `jsr (a3)` at 24BE: one for each player (2432, 2458)
+6E80
+6EAA
+# `jsr (a0)` at 44A0: what each boss does when it is beaten (the `lea` before each call of 4470 and 4476)
+4766
+4FDC
+56C4
+5C8E
+63C8
