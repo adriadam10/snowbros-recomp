@@ -23,7 +23,7 @@ struct Piece {
     uint16_t x = 0, y = 0;         // of nine bits: past 255 it comes in from the other side
 };
 
-// The game's drawings, a byte a dot, as tools/rom/drawings.py leaves them
+// The game's drawings, a byte a dot, as arcade/setup/rom.py leaves them
 struct Drawings {
     static constexpr size_t kCount = 4096, kSize = kCount * 256;
     explicit Drawings(std::vector<uint8_t> file);

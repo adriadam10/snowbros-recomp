@@ -1,0 +1,22 @@
+{
+  "from": "MAME, kaneko/snowbros.cpp, snowbros, by arcade/setup/driver.py",
+  "chips": {"sn6.bin": "4899DDCF", "sn5.bin": "AD310D3F", "sbros-1.41": "16F06B3A", "sbros-4.29": "E6EAB4E4"},
+  "program": "maincpu",
+  "drawings": [
+    {
+      "region": "gfx1",
+      "from": 0,
+      "size": [16, 16],
+      "count": 4096,
+      "planes": [0, 1, 2, 3],
+      "x": [0, 4, 8, 12, 16, 20, 24, 28, 256, 260, 264, 268, 272, 276, 280, 284],
+      "y": [0, 32, 64, 96, 128, 160, 192, 224, 512, 544, 576, 608, 640, 672, 704, 736],
+      "each": 1024
+    }
+  ],
+  "sound": ["sbros-4.29"],
+  "regions": {
+    "maincpu": {"size": 262144, "empty": 0, "files": [["sn6.bin", 0, 131072, 0, 1, 2, false], ["sn5.bin", 0, 131072, 1, 1, 2, false]]},
+    "gfx1": {"size": 524288, "empty": 0, "files": [["sbros-1.41", 0, 524288, 0, 1, 1, false]]}
+  }
+}
