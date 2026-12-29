@@ -23,6 +23,10 @@ board's own switch for not dying. Its sound, all 4,864 orders, is at the board's
 
 ## Installing
 
+**Easy Setup**: install it from [RecompLauncher](https://recomplauncher.com/game/snowbros-recomp), pick your copy and press Play.
+
+**On its own**:
+
 1. Have your copy ready: `snowbros.zip`, the set MAME calls *Snow Bros. - Nick & Tom (set 1)*. Another version is refused, and it says why.
 2. Download the file for your system from the [releases](https://github.com/adriadam10/snowbros-recomp/releases). Leave a gigabyte free.
    - **Windows** 10 (version 1809) or newer: unpack the `.zip` and open `snowbros-recomp.exe`.
