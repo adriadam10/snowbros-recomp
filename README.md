@@ -5,6 +5,10 @@
 <p align="center"><b><i>Snow Bros.</i> (Arcade) recompiled to run natively.</b></p>
 
 <p align="center">
+  <a href="https://recomplauncher.com/game/snowbros-recomp"><img src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" alt="Get it on RecompLauncher" height="56"></a>
+</p>
+
+<p align="center">
   <b><a href="https://github.com/adriadam10/snowbros-recomp/releases">Releases</a></b> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/adriadam10/snowbros-recomp/issues">Issues</a> ·
@@ -23,7 +27,8 @@ board's own switch for not dying. Its sound, all 4,864 orders, is at the board's
 
 ## Installing
 
-**Easy Setup**: install it from [RecompLauncher](https://recomplauncher.com/game/snowbros-recomp), pick your copy and press Play.
+**Easy Setup**: install it from [RecompLauncher](https://recomplauncher.com/game/snowbros-recomp), pick your copy and press
+Play. The launcher brings the updates and keeps your saves.
 
 **On its own**:
 
